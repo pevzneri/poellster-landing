@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Poellster</title>
+<title>Pevzner Projects</title>
 <style>
   :root {
     --bg: #0b0c10;
@@ -90,6 +90,13 @@
     font-size: 0.8rem;
     color: var(--accent);
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+  .tile:hover .link {
+    opacity: 1;
+    transform: translateY(0);
   }
   .tile .badge {
     position: absolute;
@@ -112,7 +119,7 @@
 </head>
 <body>
   <header>
-    <h1>Poellster</h1>
+    <h1>Pevzner Projects</h1>
     <p>A collection of tools and apps.</p>
   </header>
 
@@ -151,6 +158,13 @@
       <p>Life automations dashboard.</p>
       <div class="link">dashboard.poellster.com:3001</div>
       <div class="badge">Tailscale only</div>
+    </a>
+
+    <a class="tile" href="https://chatgpt.poellster.com" target="_blank" rel="noopener">
+      <div class="icon">🎯</div>
+      <h2>OpenAI Prep</h2>
+      <p>Solutions Engineer interview prep curriculum.</p>
+      <div class="link">chatgpt.poellster.com</div>
     </a>
   </div>
 
